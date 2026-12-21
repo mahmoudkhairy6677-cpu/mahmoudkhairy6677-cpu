@@ -1,0 +1,56 @@
+{
+  "username": "mahmoudkhairy6677-cpu",
+  "name": "MAHMOUD",
+  "role": "Arabic AI educator, building with AI",
+  "location": "EGYPT",
+  "photo": "profile/assets/photo.jpg",
+
+  "about": [
+    {
+      "message": "Published KAIRO, an Arabic RTL web page",
+      "date": "2026-12-06"
+    },
+    {
+      "message": "Deployed Navy Mirage with GitHub Actions",
+      "date": "2026-10-19"
+    },
+    {
+      "message": "Published Navy Mirage, a neumorphic music player",
+      "date": "2026-10-18"
+    }
+  ],
+
+  "stack": [
+    "TypeScript",
+    "React",
+    "Vite",
+    "Tailwind CSS",
+    "Google Gemini",
+    "HTML5",
+    "GitHub Actions",
+    "GitHub"
+  ],
+
+  "projects": [
+    {
+      "name": "-navy-mirage",
+      "url": "https://github.com/mahmoudkhairy6677-cpu/-navy-mirage",
+      "description": "Mobile-first neumorphic music player with local audio playback, a glowing visualizer and dark/light themes.",
+      "language": "TypeScript",
+      "tags": ["React", "Vite", "Tailwind"]
+    },
+    {
+      "name": "kairo98",
+      "url": "https://github.com/mahmoudkhairy6677-cpu/kairo98",
+      "description": "KAIRO, an Arabic right-to-left web page in a single HTML file.",
+      "language": "HTML",
+      "tags": ["HTML", "RTL", "Arabic"]
+    }
+  ],
+
+  "links": {
+    "github": "https://github.com/mahmoudkhairy6677-cpu",
+    "youtube": "https://youtube.com/@kairo98",
+    "website": "https://kairo98.pages.dev/"
+  }
+}
