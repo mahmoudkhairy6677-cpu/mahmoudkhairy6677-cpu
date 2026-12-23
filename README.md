@@ -33,7 +33,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
-  <img src="profile/cards/streak-dark.svg" alt="Contributions — 10 total, current streak 1 days, longest 3 days" width="100%">
+  <img src="profile/cards/streak-dark.svg" alt="Contributions — 10 total, current streak 0 days, longest 3 days" width="100%">
 </picture>
 </p>
 
